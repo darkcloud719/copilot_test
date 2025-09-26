@@ -1,0 +1,101 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #f7f7f7;
+}
+header {
+    background: #003366;
+    color: #fff;
+    padding: 10px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+.carousel {
+    position: relative;
+    width: 80%;
+    margin: 30px auto;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    border-radius: 8px;
+}
+.carousel-inner {
+    display: flex;
+    transition: transform 0.5s;
+}
+.carousel-item {
+    min-width: 100%;
+    padding: 40px;
+    text-align: center;
+    font-size: 1.5em;
+    background: #e3eafc;
+}
+.carousel-prev, .carousel-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #003366;
+    color: #fff;
+    border: none;
+    font-size: 2em;
+    padding: 0 15px;
+    cursor: pointer;
+    border-radius: 50%;
+    opacity: 0.7;
+}
+.carousel-prev {
+    left: 10px;
+}
+.carousel-next {
+    right: 10px;
+}
+section {
+    margin: 30px auto;
+    width: 80%;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+footer {
+    background: #003366;
+    color: #fff;
+    padding: 30px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+footer .contact, footer .social {
+    margin: 10px;
+}
+footer a {
+    color: #ffd700;
+    text-decoration: none;
+}
+footer a:hover {
+    text-decoration: underline;
+}
+.map iframe {
+    border: none;
+    border-radius: 8px;
+}
